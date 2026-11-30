@@ -1,7 +1,7 @@
 ---
 title: East elevator repair
 date: 2026-11-30T13:41:46-06:00
-expire_date: 2026-11-30T13:41:46-06:00
+expire_date: 2027-01-15T00:00:00-06:00
 image: /uploads/2023/construction-progress-580x726.jpg
 news_image_alt: Construction items and sign saying Progress in Action
 article_lead: Please use alternative elevator
