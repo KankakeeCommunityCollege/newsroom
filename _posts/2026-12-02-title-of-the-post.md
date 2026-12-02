@@ -30,8 +30,8 @@ The donation was delivered to KCC's Manufacturing and Industrial Technology Cent
 
 "My students are already excited about working on it!"
 
-KCC offers several training options designed to prepare technicians for all aspects of repair and maintenance for commercial and domestic refrigeration units, air conditioning and heating systems, and related environmental units. Program certificates can be completed while attending part-time. More in-depth programs offer specializations including commercial refrigeration, domestic refrigeration and energy audit.
+KCC offers [several training options](https://catalog.kcc.edu/degrees?program=1845&amp;type=All "several training options"){: target="_blank" rel="noopener"} designed to prepare technicians for all aspects of repair and maintenance for commercial and domestic refrigeration units, air conditioning and heating systems, and related environmental units. Program certificates can be completed while attending part-time. More [in-depth programs](https://catalog.kcc.edu/air-condit-refrigeration/associate-of-applied-science/air-conditioning-and-refrigeration "in-depth programs"){: target="_blank" rel="noopener"} offer specializations including commercial refrigeration, domestic refrigeration and energy audit.
 
-For information, submit a contact form at https://info.kcc.edu or contact Meyer at [bmeyer@kcc.edu](mailto:jrogers@kcc.edu).
+For information, submit a contact form at [https://info.kcc.edu](https://info.kcc.edu "https://info.kcc.edu"){: target="_blank" rel="noopener"} or contact Meyer at [bmeyer@kcc.edu](mailto:jrogers@kcc.edu).
 
 &nbsp;
