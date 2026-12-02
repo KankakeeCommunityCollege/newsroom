@@ -2,13 +2,15 @@
 title: Big donation for KCC HVAC program
 date: 2026-12-02T13:13:07-06:00
 expire_date: 2026-12-02T13:13:07-06:00
-image: https://cdn.kcc.edu/newsroom/reverse-logo-in-circle.png
-news_image_alt: Add descriptive text for the post's image
+image: /uploads/2023/hvac-donation-444x580.jpg
+news_image_alt: Students, staff and a rep from Lennox pose with the HVAC unit donation.
 article_lead: Equipment enhances student training opportunities
 video_content: false
 video_link: https://youtu.be/4d2LkGjg5bM
 press_release: false
 ---
+![Students, staff and a rep from Lennox pose with the HVAC unit donation.](/uploads/2023/lennox-hvac-donation-309x232-img-20261118-134859630-hdr.jpg "HVAC donation from Lennox"){: width="309" height="232"}
+
 Lennox recently donated a lightly used, 15-ton packaged HVAC unit to Kankakee Community College. The unit, formerly used in a Chicago-area hotel, has a value of more than $12,000.
 
 According to Lennox.com, a packaged HVAC unit is an all-in-one, high-capacity heating and cooling system designed for commercial and large light-commercial buildings. It provides heating and cooling without requiring separate indoor mechanical space for a furnace or air handler.
@@ -34,4 +36,4 @@ KCC offers [several training options](https://catalog.kcc.edu/degrees?program=18
 
 For information, submit a contact form at [https://info.kcc.edu](https://info.kcc.edu "https://info.kcc.edu"){: target="_blank" rel="noopener"} or contact Meyer at [bmeyer@kcc.edu](mailto:jrogers@kcc.edu).
 
-&nbsp;
+Shown in the photo above are: (Left-right) Kevis DuBois, Lennox representative; Everardo Mendoza, Jonathan Rowe; Andrew Dunsworth; Skyler Crowson; \_\_\_\_\_\_, KCC staff; Andrew Storm; and Bryon Myer, KCC program coordinator.
