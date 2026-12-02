@@ -1,26 +1,37 @@
 ---
-title: Title of the post
+title: Big donation for KCC HVAC program
 date: 2026-12-02T13:13:07-06:00
 expire_date: 2026-12-02T13:13:07-06:00
 image: https://cdn.kcc.edu/newsroom/reverse-logo-in-circle.png
 news_image_alt: Add descriptive text for the post's image
-article_lead: A short lead for the article
+article_lead: Equipment enhances student training opportunities
 video_content: false
 video_link: https://youtu.be/4d2LkGjg5bM
 press_release: false
 ---
-The Lennox 15 ton packaged HVAC unit is bigger than some cars: more than 50 inches tall, almost 8 feet wide, and more than 12 feet long.
+Lennox recently donated a lightly used, 15-ton packaged HVAC unit to Kankakee Community College. The unit, formerly used in a Chicago-area hotel, has a value of more than $12,000.
 
-Something of those dimensions can also make a big impact for students. Lennox recently donated a lightly used 15 ton packaged HVAC unit to Kankakee Community College. The unit is an all-in-one, high-capacity heating and cooling unit, according to the Lennox website. It can be used in commercial or large light-commercial buildings without needing indoor mechanical space for a separate furnace or air handler. The unit donated to KCC was formerly in a Chicago-area hotel.
+According to Lennox.com, a packaged HVAC unit is an all-in-one, high-capacity heating and cooling system designed for commercial and large light-commercial buildings. It provides heating and cooling without requiring separate indoor mechanical space for a furnace or air handler.
 
-It will become part of the college's Heating, Ventilation and Air Conditioning program, giving students an opportunity for real-word experience and practice troubleshooting in courses such as:
+At KCC, the large-scale component will be helpful to KCC's Heating, Ventilation and Air Conditioning program.
 
-• Heat Pumps<br />• Fundamentals of Air Conditioning<br />• Commercial Refrigeration<br />• Controls and Circuitry<br />• Heating Plants<br />• Installation Skills
+According to KCC Professor Bryon Meyer, it gives students an opportunity for real-world experience and troubleshooting practice in courses such as:
 
-The donation arrived at KCC’s Manufacturing and Industrial Technology Center in Kankakee on Wednesday, Nov. 18. It has a value over $12,000.
+* [**Heat Pumps**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1222 "Heat Pumps"){: target="_blank" rel="noopener"}
+* [**Fundamentals of Air Conditioning**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1014 "Fundamentals of Air Conditioning"){: target="_blank" rel="noopener"}
+* [**Commercial Refrigeration**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1124 "Commercial Refrigeration"){: target="_blank" rel="noopener"}
+* [**Controls and Circuitry for HVAC**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1023 "Controls and Circuitry for HVAC"){: target="_blank" rel="noopener"}
+* [**Heating Plants**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1214 "Heating Plants")
+* [**Installation Skills**](https://catalog.kcc.edu/air-condit-refrigeration/airc-1422 "Heating Plants"){: target="_blank" rel="noopener"}
 
-"It is definitely a blessing," said Bryon Meyer, coordinator of KCC's Heating, Ventilation and Air Conditioning program. "It will enable us to put more emphasis on Commercial HVAC by having a real-world system for troubleshooting and instruction.
+The donation was delivered to KCC's Manufacturing and Industrial Technology Center in Kankakee on Wednesday, Nov. 18.
+
+"It is definitely a blessing," said Meyer, who coordinates of KCC's Air Conditioning and Refrigeration program. "It will enable us to put more emphasis on Commercial HVAC by having a real-world system for troubleshooting and instruction.
 
 "My students are already excited about working on it!"
 
-KCC appreciated the donation and thanks Lennox for investing in the next generation of skilled HVAC professionals!
+KCC offers several training options designed to prepare technicians for all aspects of repair and maintenance for commercial and domestic refrigeration units, air conditioning and heating systems, and related environmental units. Program certificates can be completed while attending part-time. More in-depth programs offer specializations including commercial refrigeration, domestic refrigeration and energy audit.
+
+For information, submit a contact form at https://info.kcc.edu or contact Meyer at [bmeyer@kcc.edu](mailto:jrogers@kcc.edu).
+
+&nbsp;
