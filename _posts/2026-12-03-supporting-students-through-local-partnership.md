@@ -1,5 +1,5 @@
 ---
-title: Supporting students through local partnership
+title: Community partnership for student support
 date: 2026-12-03T12:06:54-06:00
 expire_date: 2026-12-21T00:00:00-06:00
 image: /uploads/2023/coats-580x870.jpg
