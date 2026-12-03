@@ -9,9 +9,9 @@ video_content: false
 video_link: https://youtu.be/4d2LkGjg5bM
 press_release: false
 ---
-KCC is excited to announce a new community partnership with [Embrace Consignment](https://embraceconsignment.com/ "Embrace Consignment website"){: target="_blank" rel="noopener"} as we transition from operating the Cavalier Closet to a new approach to supporting students with clothing needs.
+KCC is excited to announce a new community partnership with [Embrace Consignment](https://embraceconsignment.com/ "Embrace Consignment website"){: target="_blank" rel="noopener"}, which is part of a transition from operating the Cavalier Closet to helping with clothing needs in a different way.
 
-To kick off this partnership, we are hosting a Winter Clothing Drive from **Monday, November 30 through Monday, December 21**! Community members, employees, and students are encouraged to donate gently used winter clothing.
+A Winter Clothing Drive is underway until **Monday, December 21**! Community members, employees, and students are encouraged to donate gently used winter clothing.
 
 **Preferred donation items include**:
 
@@ -30,14 +30,14 @@ To kick off this partnership, we are hosting a Winter Clothing Drive from **Mond
 * Gently used shoes
 * Cold-weather footwear
 
-All donated items will be placed on a KCC Consignment Account with Embrace Consignment. Proceeds generated from the sale of donated items will go directly toward supporting KCC students who demonstrate a financial need. Students will be able to receive assistance through referrals from our Student Success Navigators.
+All donated items will be placed on a KCC Consignment Account with Embrace Consignment. Proceeds from the sale of donated items will directly support KCC students who demonstrate a financial need. Students will be able to receive assistance through referrals from Student Success Navigators.
 
-Every donation makes a difference and helps us continue supporting our students beyond the classroom!
+"Every donation makes a difference and helps us continue supporting our students beyond the classroom!" said Maurice Sullivan, KCC's coordinator of student life and development.
 
-**Campus donation bin locations**:
+**Donation bin locations**:
 
-* Outside the KCC Library
+* Outside the KCC Miner Memorial Library
 * Welcome Center
-* D Hallway, 1st Floor near elevator
+* Workforce Development Center Building D Hallway, 1st Floor near central elevator
 
 Give back this winter! Your donations can help make a difference in the life of a KCC student.
