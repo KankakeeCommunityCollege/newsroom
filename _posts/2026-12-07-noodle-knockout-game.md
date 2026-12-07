@@ -1,7 +1,7 @@
 ---
 title: Noodle Knockout Game
 date: 2026-12-07T09:27:40-06:00
-expire_date: 2026-12-07T09:27:40-06:00
+expire_date: 2026-12-11T00:00:00-06:00
 image: /uploads/2023/pool-noodle-443x580.jpg
 news_image_alt: Pool noodle with graphics around it
 article_lead: Students invited Dec. 7-10
