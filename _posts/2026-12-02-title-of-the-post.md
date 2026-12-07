@@ -1,5 +1,5 @@
 ---
-title: Big donation for KCC HVAC program
+title: HVAC program accepts donation
 date: 2026-12-03T13:13:00-06:00
 expire_date: 2027-01-16T00:00:00-06:00
 image: /uploads/2023/hvac-donation-444x580.jpg
@@ -36,4 +36,4 @@ KCC offers [several training options](https://catalog.kcc.edu/degrees?program=18
 
 For information, submit a contact form at [https://info.kcc.edu](https://info.kcc.edu "https://info.kcc.edu"){: target="_blank" rel="noopener"} or contact Meyer at [bmeyer@kcc.edu](mailto:jrogers@kcc.edu).
 
-Shown in the photo above are: (Left-right) Kevis DuBois, Lennox representative; Everardo Mendoza, Jonathan Rowe; Andrew Dunsworth; Skyler Crowson; Brian O'Hagan, KCC staff; Andrew Storm; and Bryon Myer, KCC program coordinator.
+Shown in the photo above are: (Left-right) Kevis DuBois, Lennox representative; Everardo Mendoza, Jonathan Rowe; Andrew Dunsworth; Skyler Crowson; Brian O’Hagan, KCC staff; Andrew Storm; and Bryon Myer, KCC program coordinator.
