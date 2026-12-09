@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkkcc_newsroom)?self.webpackChunkkcc_newsroom:self.webpackChunkkcc_newsroom=[]).push([[298],{8298:function(e,n){n.default=function(){window.location.href.indexOf("#contact")>-1&&setTimeout(function(){let e=window.innerHeight+3e3;window.scroll("0",e)},2e3)}}}]);
