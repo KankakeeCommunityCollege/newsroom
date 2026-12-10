@@ -11,10 +11,10 @@ press_release: false
 ---
 Kankakee Community College has joined TikTok!
 
-The new account expands the college's social media presence, said Katelyn Jones, KCC's coordinator of social media. KCC's TikTok is **@kccedu**.
+The new account expands the college’s social media presence, said Katelyn Jones, KCC’s coordinator of social media. KCC’s TikTok is **@kccedu**.
 
-The new account will feature a variety of content highlighting college happenings, student life, special events, fun moments and other aspects of the college experience. Jones said the college will build it's TikTok over the next several months.
+The new account will feature a variety of content highlighting college happenings, student life, special events, fun moments and other aspects of the college experience. Jones said the college will build it’s TikTok over the next several months.
 
-"Through our TikTok presence, KCC aims to share college spirit and give followers another way to stay connected with our college community," Jones said. "Hit follow to catch our latest moments and stay connected with what’s happening at KCC!"
+“Through our TikTok presence, KCC aims to share college spirit and give followers another way to stay connected with our college community,” Jones said. “Hit follow to catch our latest moments and stay connected with what’s happening at KCC!”
 
 &nbsp;
