@@ -4,7 +4,7 @@ date: 2026-12-21T14:36:00-06:00
 expire_date: 2027-05-31T00:00:00-05:00
 image: /uploads/2022/honorslist.png
 news_image_alt: KCC Honors List graphic
-article_lead: 'Congratulations everyone! '
+article_lead: Great work, everyone!
 video_content: false
 video_link: https://youtu.be/4d2LkGjg5bM
 press_release: false
