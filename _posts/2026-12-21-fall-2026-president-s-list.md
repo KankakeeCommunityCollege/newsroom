@@ -1,6 +1,6 @@
 ---
 title: Fall 2026 President's List
-date: 2026-12-21T15:32:03-06:00
+date: 2026-12-21T03:32:00-06:00
 expire_date: 2027-05-29T00:00:00-05:00
 image: /uploads/2022/presidentslist.png
 news_image_alt: KCC President's List graphic
