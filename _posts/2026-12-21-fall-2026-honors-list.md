@@ -1,7 +1,7 @@
 ---
 title: Fall 2026 Honors List
-date: 2026-12-21T14:36:00-06:00
-expire_date: 2027-05-31T00:00:00-05:00
+date: 2026-12-21T08:36:00-06:00
+expire_date: 2027-05-30T00:00:00-05:00
 image: /uploads/2022/honorslist.png
 news_image_alt: KCC Honors List graphic
 article_lead: Great work, everyone!
